@@ -51,9 +51,7 @@ import kotlinx.coroutines.launch
 import java.io.File
 import java.io.PrintWriter
 import java.io.StringWriter
-import androidx.compose.foundation.Image
-import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.layout.ContentScale
+
 import android.content.Context
 
 class MainViewModel(application: Application) : AndroidViewModel(application) {
