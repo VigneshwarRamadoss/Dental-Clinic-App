@@ -79,3 +79,13 @@ To maintain institutional-grade reliability, the app features an uncaught except
     GEMINI_API_KEY=your_gemini_api_key_here
     ```
 5.  Launch the app on a connected emulator or physical Android device!
+
+---
+
+## ⚖️ License & Rights
+
+© 2026 **THE DOT** Company. All Rights Reserved.
+
+DentaLux and all associated assets, source code, designs, and documentation are the exclusive intellectual property of **THE DOT** Company. Unauthorized reproduction, distribution, modification, or commercial use of any part of this application without explicit written permission from **THE DOT** Company is strictly prohibited.
+
+> *"Crafted with care. Protected by rights. Powered by THE DOT."*
