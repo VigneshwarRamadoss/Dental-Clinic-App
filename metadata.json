@@ -1,0 +1,6 @@
+{
+  "name": "DentaLux",
+  "description": "Your smile, our expertise. A premium dental booking app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
